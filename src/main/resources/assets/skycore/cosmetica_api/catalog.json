@@ -1,0 +1,2261 @@
+{
+    "version":  1,
+    "source":  "Cosmetica public API",
+    "count":  322,
+    "items":  [
+                  {
+                      "id":  "cosmetica_7z0ld",
+                      "source_id":  "7Z0lD",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_7z0ld",
+                      "display_name_en":  "black cat"
+                  },
+                  {
+                      "id":  "cosmetica_zsczm",
+                      "source_id":  "zSczM",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_zsczm",
+                      "display_name_en":  "Junior\u0027s Purple Hand Flames"
+                  },
+                  {
+                      "id":  "cosmetica_w6gun",
+                      "source_id":  "w6guN",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_w6gun",
+                      "display_name_en":  "Duckert (shoulder)"
+                  },
+                  {
+                      "id":  "cosmetica_ja9ds",
+                      "source_id":  "ja9Ds",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ja9ds",
+                      "display_name_en":  "Claw Dagger Slim"
+                  },
+                  {
+                      "id":  "cosmetica_ahtzw",
+                      "source_id":  "AHTzW",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ahtzw",
+                      "display_name_en":  "among us crewmate"
+                  },
+                  {
+                      "id":  "cosmetica_9cibp",
+                      "source_id":  "9ciBP",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_9cibp",
+                      "display_name_en":  "Allay (Navy)"
+                  },
+                  {
+                      "id":  "cosmetica_qbejz",
+                      "source_id":  "qbeJZ",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qbejz",
+                      "display_name_en":  "Dragon Slayer sword"
+                  },
+                  {
+                      "id":  "cosmetica_cp49g",
+                      "source_id":  "cP49g",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_cp49g",
+                      "display_name_en":  "Lil Warden Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_ycldf",
+                      "source_id":  "yCLDf",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ycldf",
+                      "display_name_en":  "COOL FASHION AXOLOTL"
+                  },
+                  {
+                      "id":  "cosmetica_ouybk",
+                      "source_id":  "OUYBk",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ouybk",
+                      "display_name_en":  "FAT RAT"
+                  },
+                  {
+                      "id":  "cosmetica_qnifj",
+                      "source_id":  "QNifj",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_qnifj",
+                      "display_name_en":  "animated purple slim armflame"
+                  },
+                  {
+                      "id":  "cosmetica_sovue",
+                      "source_id":  "SOVUe",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_sovue",
+                      "display_name_en":  "Corrupt Katana"
+                  },
+                  {
+                      "id":  "cosmetica_r8qcc",
+                      "source_id":  "r8qCc",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_r8qcc",
+                      "display_name_en":  "Lil Bee Buddy (large)"
+                  },
+                  {
+                      "id":  "cosmetica_ss4yc",
+                      "source_id":  "SS4YC",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ss4yc",
+                      "display_name_en":  "Junior\u0027s Hand Flames"
+                  },
+                  {
+                      "id":  "cosmetica_og3vx",
+                      "source_id":  "oG3Vx",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_og3vx",
+                      "display_name_en":  "Claw Daggers"
+                  },
+                  {
+                      "id":  "cosmetica_n39yo",
+                      "source_id":  "n39YO",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_n39yo",
+                      "display_name_en":  "Opossum"
+                  },
+                  {
+                      "id":  "cosmetica_uswt2",
+                      "source_id":  "uSwt2",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_uswt2",
+                      "display_name_en":  "Black Cat"
+                  },
+                  {
+                      "id":  "cosmetica_ir8pg",
+                      "source_id":  "iR8PG",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ir8pg",
+                      "display_name_en":  "Kevlar Pauldron"
+                  },
+                  {
+                      "id":  "cosmetica_uolbs",
+                      "source_id":  "UOLBS",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_uolbs",
+                      "display_name_en":  "Cat with blue eyes"
+                  },
+                  {
+                      "id":  "cosmetica_gvcfd",
+                      "source_id":  "gvcfd",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_gvcfd",
+                      "display_name_en":  "Evil little crow"
+                  },
+                  {
+                      "id":  "cosmetica_ql83s",
+                      "source_id":  "qL83s",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ql83s",
+                      "display_name_en":  "Junior\u0027s Blue Hand Flames"
+                  },
+                  {
+                      "id":  "cosmetica_4lfsn",
+                      "source_id":  "4lFsn",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_4lfsn",
+                      "display_name_en":  "Black Cat hears"
+                  },
+                  {
+                      "id":  "cosmetica_od07r",
+                      "source_id":  "Od07R",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_od07r",
+                      "display_name_en":  "wowEmpress\u0027 Arm Guard"
+                  },
+                  {
+                      "id":  "cosmetica_spyhe",
+                      "source_id":  "SPYHe",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_spyhe",
+                      "display_name_en":  "Black Dragon"
+                  },
+                  {
+                      "id":  "cosmetica_rm2xe",
+                      "source_id":  "Rm2xE",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_rm2xe",
+                      "display_name_en":  "purple slim hand flames"
+                  },
+                  {
+                      "id":  "cosmetica_y00p8",
+                      "source_id":  "y00P8",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_y00p8",
+                      "display_name_en":  "Big Black Knight Pauldron"
+                  },
+                  {
+                      "id":  "cosmetica_iewxy",
+                      "source_id":  "ieWXy",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_iewxy",
+                      "display_name_en":  "Sir Shrimp, my cat"
+                  },
+                  {
+                      "id":  "cosmetica_oz3c2",
+                      "source_id":  "oz3c2",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_oz3c2",
+                      "display_name_en":  "Snivy\u0027s Demonic Wings (red)"
+                  },
+                  {
+                      "id":  "cosmetica_4oukt",
+                      "source_id":  "4OukT",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_4oukt",
+                      "display_name_en":  "Copper/Amethyst Katana"
+                  },
+                  {
+                      "id":  "cosmetica_ih8sd",
+                      "source_id":  "Ih8Sd",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ih8sd",
+                      "display_name_en":  "Samurai Pauldron Red"
+                  },
+                  {
+                      "id":  "cosmetica_b423h",
+                      "source_id":  "b423H",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_b423h",
+                      "display_name_en":  "demon crystal (Mhyrolia)"
+                  },
+                  {
+                      "id":  "cosmetica_xsauz",
+                      "source_id":  "XSaUz",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_xsauz",
+                      "display_name_en":  "Hunting Knife Arm Holster"
+                  },
+                  {
+                      "id":  "cosmetica_ummps",
+                      "source_id":  "umMps",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ummps",
+                      "display_name_en":  "_Lampp\u0027s Katana"
+                  },
+                  {
+                      "id":  "cosmetica_xruer",
+                      "source_id":  "XRUEr",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_xruer",
+                      "display_name_en":  "nxy dragon wings"
+                  },
+                  {
+                      "id":  "cosmetica_hwkiq",
+                      "source_id":  "hwkIq",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_hwkiq",
+                      "display_name_en":  "Enchantment Aura (Purple)"
+                  },
+                  {
+                      "id":  "cosmetica_8nfzq",
+                      "source_id":  "8nfzQ",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_8nfzq",
+                      "display_name_en":  "black cat (trans halo)"
+                  },
+                  {
+                      "id":  "cosmetica_fbhwv",
+                      "source_id":  "fBHwv",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fbhwv",
+                      "display_name_en":  "Lil Bee Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_pegzh",
+                      "source_id":  "PeGZH",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_pegzh",
+                      "display_name_en":  "Deadpool\u0027s Katana Waist"
+                  },
+                  {
+                      "id":  "cosmetica_fifx0",
+                      "source_id":  "FiFX0",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fifx0",
+                      "display_name_en":  "White cat (with halo)"
+                  },
+                  {
+                      "id":  "cosmetica_b9v94",
+                      "source_id":  "b9v94",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_b9v94",
+                      "display_name_en":  "Angel Wings"
+                  },
+                  {
+                      "id":  "cosmetica_2ojzp",
+                      "source_id":  "2ojzP",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_2ojzp",
+                      "display_name_en":  "Pheles Wings (Mhyrolia)"
+                  },
+                  {
+                      "id":  "cosmetica_begeq",
+                      "source_id":  "BEGEQ",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_begeq",
+                      "display_name_en":  "Blue Scarf"
+                  },
+                  {
+                      "id":  "cosmetica_kuiae",
+                      "source_id":  "kUiAE",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_kuiae",
+                      "display_name_en":  "Dagger holster"
+                  },
+                  {
+                      "id":  "cosmetica_jryvu",
+                      "source_id":  "JRYVu",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_jryvu",
+                      "display_name_en":  "Dragon Claws [wide - fixed]"
+                  },
+                  {
+                      "id":  "cosmetica_xrnik",
+                      "source_id":  "xRNik",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_xrnik",
+                      "display_name_en":  "khost\u0027s 32x Rat"
+                  },
+                  {
+                      "id":  "cosmetica_otnf8",
+                      "source_id":  "oTNF8",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_otnf8",
+                      "display_name_en":  "Cool War Axolotl"
+                  },
+                  {
+                      "id":  "cosmetica_ancf9",
+                      "source_id":  "anCF9",
+                      "category":  "left_leg",
+                      "path":  "cosmetica_api/left_leg/cosmetica_ancf9",
+                      "display_name_en":  "Leg Vines"
+                  },
+                  {
+                      "id":  "cosmetica_z1dfm",
+                      "source_id":  "z1dFm",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_z1dfm",
+                      "display_name_en":  "Despair Side (By Ryaw)"
+                  },
+                  {
+                      "id":  "cosmetica_nkhd8",
+                      "source_id":  "nkHd8",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_nkhd8",
+                      "display_name_en":  "mini Panda"
+                  },
+                  {
+                      "id":  "cosmetica_mctpc",
+                      "source_id":  "MCtpC",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_mctpc",
+                      "display_name_en":  "Skull Pauldron"
+                  },
+                  {
+                      "id":  "cosmetica_u0ciy",
+                      "source_id":  "u0CIy",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_u0ciy",
+                      "display_name_en":  "Demon Tail"
+                  },
+                  {
+                      "id":  "cosmetica_rk15m",
+                      "source_id":  "rk15m",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_rk15m",
+                      "display_name_en":  "IkeSmash12\u0027s Cat A"
+                  },
+                  {
+                      "id":  "cosmetica_zw90w",
+                      "source_id":  "zW90W",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_zw90w",
+                      "display_name_en":  "Autumn\u0027s Wings"
+                  },
+                  {
+                      "id":  "cosmetica_u3bci",
+                      "source_id":  "u3BCi",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_u3bci",
+                      "display_name_en":  "calico cat"
+                  },
+                  {
+                      "id":  "cosmetica_vi9vl",
+                      "source_id":  "vi9Vl",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_vi9vl",
+                      "display_name_en":  "Bruh_"
+                  },
+                  {
+                      "id":  "cosmetica_fkef3",
+                      "source_id":  "fKef3",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_fkef3",
+                      "display_name_en":  "Even cooler Axolotl"
+                  },
+                  {
+                      "id":  "cosmetica_lk52h",
+                      "source_id":  "Lk52H",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_lk52h",
+                      "display_name_en":  "BastiGHG Golden Ruby Wings"
+                  },
+                  {
+                      "id":  "cosmetica_6uvzq",
+                      "source_id":  "6UVzQ",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_6uvzq",
+                      "display_name_en":  "RatWithPats"
+                  },
+                  {
+                      "id":  "cosmetica_ezmvn",
+                      "source_id":  "ezMvn",
+                      "category":  "left_leg",
+                      "path":  "cosmetica_api/left_leg/cosmetica_ezmvn",
+                      "display_name_en":  "Crimson_181_TTV\u0027s Knife"
+                  },
+                  {
+                      "id":  "cosmetica_uptjm",
+                      "source_id":  "uPTJm",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_uptjm",
+                      "display_name_en":  "Little Claws"
+                  },
+                  {
+                      "id":  "cosmetica_wsanf",
+                      "source_id":  "wSAnf",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wsanf",
+                      "display_name_en":  "Sneaky\u0027s Wings"
+                  },
+                  {
+                      "id":  "cosmetica_emjdh",
+                      "source_id":  "eMJDh",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_emjdh",
+                      "display_name_en":  "possum friend"
+                  },
+                  {
+                      "id":  "cosmetica_s90uy",
+                      "source_id":  "s90Uy",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_s90uy",
+                      "display_name_en":  "Cute Dog With Blue Collar"
+                  },
+                  {
+                      "id":  "cosmetica_ezv1n",
+                      "source_id":  "ezV1N",
+                      "category":  "right_leg",
+                      "path":  "cosmetica_api/right_leg/cosmetica_ezv1n",
+                      "display_name_en":  "Chain Pants V1"
+                  },
+                  {
+                      "id":  "cosmetica_vbjqx",
+                      "source_id":  "vbjQx",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_vbjqx",
+                      "display_name_en":  "End Dragon Pendant"
+                  },
+                  {
+                      "id":  "cosmetica_ruuy3",
+                      "source_id":  "ruUY3",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_ruuy3",
+                      "display_name_en":  "King Crown"
+                  },
+                  {
+                      "id":  "cosmetica_s7u6r",
+                      "source_id":  "s7U6R",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_s7u6r",
+                      "display_name_en":  "Wings hi-res test"
+                  },
+                  {
+                      "id":  "cosmetica_hyba7",
+                      "source_id":  "hyba7",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_hyba7",
+                      "display_name_en":  "DS Artorias Left Arm"
+                  },
+                  {
+                      "id":  "cosmetica_ldqfx",
+                      "source_id":  "ldqfX",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ldqfx",
+                      "display_name_en":  "? Raider\u0027s Gang Spy ?"
+                  },
+                  {
+                      "id":  "cosmetica_bdplp",
+                      "source_id":  "bdpLp",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_bdplp",
+                      "display_name_en":  "Fire Hand - High Resolution"
+                  },
+                  {
+                      "id":  "cosmetica_yocou",
+                      "source_id":  "yOcOu",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_yocou",
+                      "display_name_en":  "Jake The Dog"
+                  },
+                  {
+                      "id":  "cosmetica_uvvlp",
+                      "source_id":  "uvVlP",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_uvvlp",
+                      "display_name_en":  "Samurai Pauldron Purple"
+                  },
+                  {
+                      "id":  "cosmetica_bn4bv",
+                      "source_id":  "bn4Bv",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_bn4bv",
+                      "display_name_en":  "Xtsv\u0027s Horned Pauldron"
+                  },
+                  {
+                      "id":  "cosmetica_ephop",
+                      "source_id":  "ePhOp",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ephop",
+                      "display_name_en":  "Blood Wings"
+                  },
+                  {
+                      "id":  "cosmetica_4v4wb",
+                      "source_id":  "4v4wB",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_4v4wb",
+                      "display_name_en":  "Kitty Paw Print"
+                  },
+                  {
+                      "id":  "cosmetica_ytnxm",
+                      "source_id":  "YTnXm",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ytnxm",
+                      "display_name_en":  "Miku Plush"
+                  },
+                  {
+                      "id":  "cosmetica_raamg",
+                      "source_id":  "rAaMg",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_raamg",
+                      "display_name_en":  "Backpack"
+                  },
+                  {
+                      "id":  "cosmetica_z9q2s",
+                      "source_id":  "Z9q2S",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_z9q2s",
+                      "display_name_en":  "Dragon wings and Cat tail"
+                  },
+                  {
+                      "id":  "cosmetica_zigva",
+                      "source_id":  "zIGva",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_zigva",
+                      "display_name_en":  "Snail buddy"
+                  },
+                  {
+                      "id":  "cosmetica_9f9et",
+                      "source_id":  "9f9et",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_9f9et",
+                      "display_name_en":  "Sculk wings"
+                  },
+                  {
+                      "id":  "cosmetica_pk0yb",
+                      "source_id":  "Pk0Yb",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_pk0yb",
+                      "display_name_en":  "Rengoku Katana"
+                  },
+                  {
+                      "id":  "cosmetica_jg8wl",
+                      "source_id":  "Jg8wl",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_jg8wl",
+                      "display_name_en":  "Modular SC"
+                  },
+                  {
+                      "id":  "cosmetica_tggbf",
+                      "source_id":  "tgGbf",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_tggbf",
+                      "display_name_en":  "Arm Vines (no flower)"
+                  },
+                  {
+                      "id":  "cosmetica_kakfw",
+                      "source_id":  "kAkFw",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_kakfw",
+                      "display_name_en":  "Ravens (Original by Redjie)"
+                  },
+                  {
+                      "id":  "cosmetica_jkcqc",
+                      "source_id":  "JkcqC",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_jkcqc",
+                      "display_name_en":  "big red sword"
+                  },
+                  {
+                      "id":  "cosmetica_qnqxw",
+                      "source_id":  "qNQxW",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_qnqxw",
+                      "display_name_en":  "Lusor\u0027s pistol(held)"
+                  },
+                  {
+                      "id":  "cosmetica_t9est",
+                      "source_id":  "t9EST",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_t9est",
+                      "display_name_en":  "goose (by DanKas_Official)"
+                  },
+                  {
+                      "id":  "cosmetica_9ka4s",
+                      "source_id":  "9kA4S",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_9ka4s",
+                      "display_name_en":  "Baby Ghast"
+                  },
+                  {
+                      "id":  "cosmetica_saf2v",
+                      "source_id":  "saf2v",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_saf2v",
+                      "display_name_en":  "BastiGHG ZickZack V5 Wings"
+                  },
+                  {
+                      "id":  "cosmetica_wmis8",
+                      "source_id":  "Wmis8",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wmis8",
+                      "display_name_en":  "Volt Wings"
+                  },
+                  {
+                      "id":  "cosmetica_c2hdr",
+                      "source_id":  "C2hDr",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_c2hdr",
+                      "display_name_en":  "Mouse / Rat"
+                  },
+                  {
+                      "id":  "cosmetica_uosdg",
+                      "source_id":  "UosdG",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_uosdg",
+                      "display_name_en":  "Side Cape with Pauldron v2"
+                  },
+                  {
+                      "id":  "cosmetica_i9q3d",
+                      "source_id":  "i9q3d",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_i9q3d",
+                      "display_name_en":  "Slime Friend"
+                  },
+                  {
+                      "id":  "cosmetica_5haub",
+                      "source_id":  "5haUb",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_5haub",
+                      "display_name_en":  "Shoulder Mushrooms"
+                  },
+                  {
+                      "id":  "cosmetica_iqyl2",
+                      "source_id":  "iQyL2",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_iqyl2",
+                      "display_name_en":  "black cape"
+                  },
+                  {
+                      "id":  "cosmetica_sfwne",
+                      "source_id":  "Sfwne",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_sfwne",
+                      "display_name_en":  "Golden Knight Pauldron"
+                  },
+                  {
+                      "id":  "cosmetica_fzz8l",
+                      "source_id":  "fzZ8l",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_fzz8l",
+                      "display_name_en":  "Rolex Submariner Gold Small"
+                  },
+                  {
+                      "id":  "cosmetica_gq5um",
+                      "source_id":  "gq5um",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_gq5um",
+                      "display_name_en":  "Junior\u0027s Green Hand Flames"
+                  },
+                  {
+                      "id":  "cosmetica_4quw3",
+                      "source_id":  "4Quw3",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_4quw3",
+                      "display_name_en":  "Allay (Green)"
+                  },
+                  {
+                      "id":  "cosmetica_epwis",
+                      "source_id":  "EpWiS",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_epwis",
+                      "display_name_en":  "Tabby Cat"
+                  },
+                  {
+                      "id":  "cosmetica_iznog",
+                      "source_id":  "iznOG",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_iznog",
+                      "display_name_en":  "Red Panda"
+                  },
+                  {
+                      "id":  "cosmetica_dzf9n",
+                      "source_id":  "DzF9n",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_dzf9n",
+                      "display_name_en":  "Sniffer Baby"
+                  },
+                  {
+                      "id":  "cosmetica_inlnv",
+                      "source_id":  "INlNv",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_inlnv",
+                      "display_name_en":  "Enzo the Rat"
+                  },
+                  {
+                      "id":  "cosmetica_rnnpd",
+                      "source_id":  "RNnpd",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_rnnpd",
+                      "display_name_en":  "Allay (Pink)"
+                  },
+                  {
+                      "id":  "cosmetica_i72t6",
+                      "source_id":  "I72T6",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_i72t6",
+                      "display_name_en":  "Ninja Deegans Cat"
+                  },
+                  {
+                      "id":  "cosmetica_ih187",
+                      "source_id":  "IH187",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ih187",
+                      "display_name_en":  "Baby Phantoms"
+                  },
+                  {
+                      "id":  "cosmetica_xjpxn",
+                      "source_id":  "XJPXn",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_xjpxn",
+                      "display_name_en":  "white skeletal wings"
+                  },
+                  {
+                      "id":  "cosmetica_z2ygv",
+                      "source_id":  "z2ygV",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_z2ygv",
+                      "display_name_en":  "Kevlar Pauldron Slim"
+                  },
+                  {
+                      "id":  "cosmetica_eagqm",
+                      "source_id":  "EaGQm",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_eagqm",
+                      "display_name_en":  "Based On My Cat That Passed"
+                  },
+                  {
+                      "id":  "cosmetica_yoxmc",
+                      "source_id":  "yoXMc",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_yoxmc",
+                      "display_name_en":  "Purple Frog"
+                  },
+                  {
+                      "id":  "cosmetica_7nqwb",
+                      "source_id":  "7NQWb",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_7nqwb",
+                      "display_name_en":  "Glasses Swag (2Hakama)"
+                  },
+                  {
+                      "id":  "cosmetica_bsorl",
+                      "source_id":  "BSoRl",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_bsorl",
+                      "display_name_en":  "Crown of Blazes"
+                  },
+                  {
+                      "id":  "cosmetica_lljyb",
+                      "source_id":  "llJYb",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_lljyb",
+                      "display_name_en":  "Mini Slime"
+                  },
+                  {
+                      "id":  "cosmetica_7bpeu",
+                      "source_id":  "7Bpeu",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_7bpeu",
+                      "display_name_en":  "Abyss Dragon Horns"
+                  },
+                  {
+                      "id":  "cosmetica_ex6qy",
+                      "source_id":  "eX6Qy",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_ex6qy",
+                      "display_name_en":  "black V headband"
+                  },
+                  {
+                      "id":  "cosmetica_hnmbf",
+                      "source_id":  "hnMbF",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_hnmbf",
+                      "display_name_en":  "Cat of my wife"
+                  },
+                  {
+                      "id":  "cosmetica_uv0vb",
+                      "source_id":  "uV0vb",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_uv0vb",
+                      "display_name_en":  "Owl Nova shoulder buddy"
+                  },
+                  {
+                      "id":  "cosmetica_5pkcc",
+                      "source_id":  "5pkcC",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_5pkcc",
+                      "display_name_en":  "DemonCrystal B\u0026W"
+                  },
+                  {
+                      "id":  "cosmetica_violb",
+                      "source_id":  "vioLB",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_violb",
+                      "display_name_en":  "Red Devil Horns Edit"
+                  },
+                  {
+                      "id":  "cosmetica_jdl4a",
+                      "source_id":  "jDL4A",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_jdl4a",
+                      "display_name_en":  "Dark Gray Fox Tail"
+                  },
+                  {
+                      "id":  "cosmetica_aodfl",
+                      "source_id":  "AoDfl",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_aodfl",
+                      "display_name_en":  "Purple Pauldron"
+                  },
+                  {
+                      "id":  "cosmetica_tlsnd",
+                      "source_id":  "TlSND",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_tlsnd",
+                      "display_name_en":  "Crow\u0027s Feast"
+                  },
+                  {
+                      "id":  "cosmetica_i61m2",
+                      "source_id":  "i61M2",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_i61m2",
+                      "display_name_en":  "xe\u0027s RPG arm band"
+                  },
+                  {
+                      "id":  "cosmetica_bfzbv",
+                      "source_id":  "bFzbV",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_bfzbv",
+                      "display_name_en":  "duck"
+                  },
+                  {
+                      "id":  "cosmetica_9sdq0",
+                      "source_id":  "9SDQ0",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_9sdq0",
+                      "display_name_en":  "Akatsuki Hat"
+                  },
+                  {
+                      "id":  "cosmetica_a2rgs",
+                      "source_id":  "A2rGs",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_a2rgs",
+                      "display_name_en":  "Mise\u0027 Ushanka / Shapka"
+                  },
+                  {
+                      "id":  "cosmetica_b644r",
+                      "source_id":  "B644r",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_b644r",
+                      "display_name_en":  "Lil Amanita Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_ot7ru",
+                      "source_id":  "ot7RU",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ot7ru",
+                      "display_name_en":  "Large Dark Blue Wings"
+                  },
+                  {
+                      "id":  "cosmetica_da7am",
+                      "source_id":  "dA7AM",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/right_arm/cosmetica_da7am",
+                      "display_name_en":  "Miku shoulder buddy"
+                  },
+                  {
+                      "id":  "cosmetica_qr5y2",
+                      "source_id":  "Qr5y2",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qr5y2",
+                      "display_name_en":  "Flame Aura"
+                  },
+                  {
+                      "id":  "cosmetica_u6gwe",
+                      "source_id":  "U6GWE",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_u6gwe",
+                      "display_name_en":  "Leopard Cat"
+                  },
+                  {
+                      "id":  "cosmetica_rhjky",
+                      "source_id":  "RhJKY",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_rhjky",
+                      "display_name_en":  "Loot bug"
+                  },
+                  {
+                      "id":  "cosmetica_zsjag",
+                      "source_id":  "ZsJag",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_zsjag",
+                      "display_name_en":  "Xtsv\u0027s Pauldron Red Slim"
+                  },
+                  {
+                      "id":  "cosmetica_gqawz",
+                      "source_id":  "GqAwZ",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_gqawz",
+                      "display_name_en":  "Techno Witch Hat"
+                  },
+                  {
+                      "id":  "cosmetica_pv9c8",
+                      "source_id":  "PV9c8",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_pv9c8",
+                      "display_name_en":  "Ryder shoulder cat"
+                  },
+                  {
+                      "id":  "cosmetica_wqhua",
+                      "source_id":  "wqhua",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_wqhua",
+                      "display_name_en":  "pasi1345 pink cat ears"
+                  },
+                  {
+                      "id":  "cosmetica_esb9y",
+                      "source_id":  "esB9Y",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_esb9y",
+                      "display_name_en":  "Axolotl(pink)"
+                  },
+                  {
+                      "id":  "cosmetica_a8lnb",
+                      "source_id":  "a8LnB",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_a8lnb",
+                      "display_name_en":  "Tiny Panda"
+                  },
+                  {
+                      "id":  "cosmetica_pjqcx",
+                      "source_id":  "pjqcX",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_pjqcx",
+                      "display_name_en":  "BastiGHG ZickZack 500k Wings"
+                  },
+                  {
+                      "id":  "cosmetica_glhec",
+                      "source_id":  "glHEC",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_glhec",
+                      "display_name_en":  "Cool Christmas Axolotl"
+                  },
+                  {
+                      "id":  "cosmetica_i7vgw",
+                      "source_id":  "I7vGW",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_i7vgw",
+                      "display_name_en":  "adaptetion"
+                  },
+                  {
+                      "id":  "cosmetica_kitwe",
+                      "source_id":  "KITWE",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_kitwe",
+                      "display_name_en":  "Junior\u0027s Slim Hand Flames"
+                  },
+                  {
+                      "id":  "cosmetica_6hunc",
+                      "source_id":  "6HUNC",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_6hunc",
+                      "display_name_en":  "Cat V.2"
+                  },
+                  {
+                      "id":  "cosmetica_02srp",
+                      "source_id":  "02SrP",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_02srp",
+                      "display_name_en":  "Zenitsu Plush"
+                  },
+                  {
+                      "id":  "cosmetica_vlpfj",
+                      "source_id":  "vlpfJ",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_vlpfj",
+                      "display_name_en":  "Cat Tail OK"
+                  },
+                  {
+                      "id":  "cosmetica_ggo8l",
+                      "source_id":  "Ggo8L",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ggo8l",
+                      "display_name_en":  "Grey Wings (Remastered)"
+                  },
+                  {
+                      "id":  "cosmetica_nrp5e",
+                      "source_id":  "nRp5e",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_nrp5e",
+                      "display_name_en":  "Gold Knife Arm Holster"
+                  },
+                  {
+                      "id":  "cosmetica_t6whu",
+                      "source_id":  "t6wHu",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_t6whu",
+                      "display_name_en":  "Blue Shark"
+                  },
+                  {
+                      "id":  "cosmetica_d57gp",
+                      "source_id":  "d57GP",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_d57gp",
+                      "display_name_en":  "Fabric Potato"
+                  },
+                  {
+                      "id":  "cosmetica_fmv7o",
+                      "source_id":  "FMv7o",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fmv7o",
+                      "display_name_en":  "Blocky naruto gudoudama"
+                  },
+                  {
+                      "id":  "cosmetica_qritd",
+                      "source_id":  "QrItd",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qritd",
+                      "display_name_en":  "Animated Cat tail black"
+                  },
+                  {
+                      "id":  "cosmetica_teeaa",
+                      "source_id":  "TEEAa",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_teeaa",
+                      "display_name_en":  "Samurai Shoulder Armor"
+                  },
+                  {
+                      "id":  "cosmetica_2ebtv",
+                      "source_id":  "2Ebtv",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_2ebtv",
+                      "display_name_en":  "raven wings"
+                  },
+                  {
+                      "id":  "cosmetica_uwn1x",
+                      "source_id":  "Uwn1X",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_uwn1x",
+                      "display_name_en":  "Red Dragon"
+                  },
+                  {
+                      "id":  "cosmetica_z0lgq",
+                      "source_id":  "z0lgq",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_z0lgq",
+                      "display_name_en":  "DS Artorias Right Arm"
+                  },
+                  {
+                      "id":  "cosmetica_cwktw",
+                      "source_id":  "cwKTW",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_cwktw",
+                      "display_name_en":  "Animated Wisp"
+                  },
+                  {
+                      "id":  "cosmetica_bx9qk",
+                      "source_id":  "bX9qk",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_bx9qk",
+                      "display_name_en":  "UwU Hat for Catboy Maids"
+                  },
+                  {
+                      "id":  "cosmetica_zmyau",
+                      "source_id":  "zmyaU",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_zmyau",
+                      "display_name_en":  "Samurai Pauldron Red Slim"
+                  },
+                  {
+                      "id":  "cosmetica_mmhbw",
+                      "source_id":  "mMhBW",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_mmhbw",
+                      "display_name_en":  "Duckert"
+                  },
+                  {
+                      "id":  "cosmetica_ig36c",
+                      "source_id":  "IG36c",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ig36c",
+                      "display_name_en":  "Rolex Submariner Gold Large"
+                  },
+                  {
+                      "id":  "cosmetica_72bma",
+                      "source_id":  "72Bma",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_72bma",
+                      "display_name_en":  "Skelefriend (by RedrcknRbn)"
+                  },
+                  {
+                      "id":  "cosmetica_0yofu",
+                      "source_id":  "0yofU",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_0yofu",
+                      "display_name_en":  "Brown Chicken"
+                  },
+                  {
+                      "id":  "cosmetica_ifayf",
+                      "source_id":  "ifaYF",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ifayf",
+                      "display_name_en":  "Brown cat tail"
+                  },
+                  {
+                      "id":  "cosmetica_plhar",
+                      "source_id":  "PLHar",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_plhar",
+                      "display_name_en":  "DS Artorias Chest+Sword"
+                  },
+                  {
+                      "id":  "cosmetica_wj5ak",
+                      "source_id":  "wJ5ak",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wj5ak",
+                      "display_name_en":  "(recolored) Xe\u0027s Dragon Wings"
+                  },
+                  {
+                      "id":  "cosmetica_nksal",
+                      "source_id":  "nKsAL",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_nksal",
+                      "display_name_en":  "Red Demon Horns"
+                  },
+                  {
+                      "id":  "cosmetica_nbiku",
+                      "source_id":  "NbikU",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_nbiku",
+                      "display_name_en":  "Cat"
+                  },
+                  {
+                      "id":  "cosmetica_ctcrc",
+                      "source_id":  "cTcrc",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ctcrc",
+                      "display_name_en":  "Samurai Pauldron Blue"
+                  },
+                  {
+                      "id":  "cosmetica_xt9r7",
+                      "source_id":  "xt9R7",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_xt9r7",
+                      "display_name_en":  "Junior\u0027s Slim Blue Hand Flames"
+                  },
+                  {
+                      "id":  "cosmetica_2er7g",
+                      "source_id":  "2er7g",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_2er7g",
+                      "display_name_en":  "Axolotl(Redstone)"
+                  },
+                  {
+                      "id":  "cosmetica_fnxvr",
+                      "source_id":  "FnxVR",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fnxvr",
+                      "display_name_en":  "Chapter IV Wings"
+                  },
+                  {
+                      "id":  "cosmetica_lxyza",
+                      "source_id":  "LXyzA",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_lxyza",
+                      "display_name_en":  "Samurai Pauldron Purple Slim"
+                  },
+                  {
+                      "id":  "cosmetica_b9wuk",
+                      "source_id":  "B9WuK",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_b9wuk",
+                      "display_name_en":  "Xe\u0027s Dragon Wings (blood)"
+                  },
+                  {
+                      "id":  "cosmetica_6qyoe",
+                      "source_id":  "6qYOE",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_6qyoe",
+                      "display_name_en":  "GD\u0027s Bee Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_lrnpk",
+                      "source_id":  "LrNpk",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_lrnpk",
+                      "display_name_en":  "Bee friends"
+                  },
+                  {
+                      "id":  "cosmetica_iwr0g",
+                      "source_id":  "iWr0G",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_iwr0g",
+                      "display_name_en":  "Starry Christmas Lights 3px"
+                  },
+                  {
+                      "id":  "cosmetica_dvteh",
+                      "source_id":  "DVteh",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_dvteh",
+                      "display_name_en":  "Striped Grey Cat"
+                  },
+                  {
+                      "id":  "cosmetica_m9xa4",
+                      "source_id":  "M9xa4",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_m9xa4",
+                      "display_name_en":  "Med. Sculk Shoulder"
+                  },
+                  {
+                      "id":  "cosmetica_ixls5",
+                      "source_id":  "ixlS5",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ixls5",
+                      "display_name_en":  "BastiGHG ZickZack V3 Wings"
+                  },
+                  {
+                      "id":  "cosmetica_3drcn",
+                      "source_id":  "3DRcn",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_3drcn",
+                      "display_name_en":  "Enhanced Soul Cannon"
+                  },
+                  {
+                      "id":  "cosmetica_fkkdk",
+                      "source_id":  "FKKDk",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fkkdk",
+                      "display_name_en":  "Snivy\u0027s Demonic Wings (BW)"
+                  },
+                  {
+                      "id":  "cosmetica_zpl2s",
+                      "source_id":  "zPl2S",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_zpl2s",
+                      "display_name_en":  "gray cat"
+                  },
+                  {
+                      "id":  "cosmetica_6joga",
+                      "source_id":  "6jOGa",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_6joga",
+                      "display_name_en":  "Duk"
+                  },
+                  {
+                      "id":  "cosmetica_6ux0b",
+                      "source_id":  "6UX0b",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_6ux0b",
+                      "display_name_en":  "Blue Slime"
+                  },
+                  {
+                      "id":  "cosmetica_rjsz3",
+                      "source_id":  "RJSZ3",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_rjsz3",
+                      "display_name_en":  "Draco\u0027s Wings\u0026Tail (Mhyrolia)"
+                  },
+                  {
+                      "id":  "cosmetica_wkxbt",
+                      "source_id":  "wKXbt",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wkxbt",
+                      "display_name_en":  "Bunny tail"
+                  },
+                  {
+                      "id":  "cosmetica_yirnd",
+                      "source_id":  "yIRNd",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_yirnd",
+                      "display_name_en":  "Panda"
+                  },
+                  {
+                      "id":  "cosmetica_cnvex",
+                      "source_id":  "CNVex",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_cnvex",
+                      "display_name_en":  "conexion shoulder buddy"
+                  },
+                  {
+                      "id":  "cosmetica_g3uud",
+                      "source_id":  "g3UUD",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_g3uud",
+                      "display_name_en":  "fishy fins"
+                  },
+                  {
+                      "id":  "cosmetica_jh5d7",
+                      "source_id":  "JH5D7",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_jh5d7",
+                      "display_name_en":  "Trans Arm band (Slim)"
+                  },
+                  {
+                      "id":  "cosmetica_ygenc",
+                      "source_id":  "Ygenc",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_ygenc",
+                      "display_name_en":  "Nalio Horn DГ©mon (Mhyrolia)"
+                  },
+                  {
+                      "id":  "cosmetica_mhlin",
+                      "source_id":  "mHliN",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_mhlin",
+                      "display_name_en":  "Dagger holster slim"
+                  },
+                  {
+                      "id":  "cosmetica_k3gbn",
+                      "source_id":  "k3GBn",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_k3gbn",
+                      "display_name_en":  "Black Knight Pauldron 3px"
+                  },
+                  {
+                      "id":  "cosmetica_hq50b",
+                      "source_id":  "hQ50b",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_hq50b",
+                      "display_name_en":  "Soul Cannon(Fixed)"
+                  },
+                  {
+                      "id":  "cosmetica_xybfd",
+                      "source_id":  "xybfd",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_xybfd",
+                      "display_name_en":  "Mage Black Sleeve"
+                  },
+                  {
+                      "id":  "cosmetica_ufa1t",
+                      "source_id":  "ufa1T",
+                      "category":  "right_arm",
+                      "path":  "cosmetica_api/right_arm/cosmetica_ufa1t",
+                      "display_name_en":  "red fire arm"
+                  },
+                  {
+                      "id":  "cosmetica_qpmcf",
+                      "source_id":  "QPmCF",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qpmcf",
+                      "display_name_en":  "Rainbow Dragon Wings and Tail"
+                  },
+                  {
+                      "id":  "cosmetica_gjbxr",
+                      "source_id":  "GjbxR",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_gjbxr",
+                      "display_name_en":  "VibeMetics V1 Wings"
+                  },
+                  {
+                      "id":  "cosmetica_9adzn",
+                      "source_id":  "9aDzN",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_leg/cosmetica_9adzn",
+                      "display_name_en":  "Clingy Cat"
+                  },
+                  {
+                      "id":  "cosmetica_cgvdv",
+                      "source_id":  "cGvdv",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_cgvdv",
+                      "display_name_en":  "Not Copyrighted Kirby"
+                  },
+                  {
+                      "id":  "cosmetica_6n8up",
+                      "source_id":  "6n8uP",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_6n8up",
+                      "display_name_en":  "LoupKelu\u0027s Shoulder Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_jzv8k",
+                      "source_id":  "JZv8k",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_jzv8k",
+                      "display_name_en":  "Ender Dragon Tail (Okida25)"
+                  },
+                  {
+                      "id":  "cosmetica_u0clt",
+                      "source_id":  "U0clt",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_u0clt",
+                      "display_name_en":  "Among us Crewmouse"
+                  },
+                  {
+                      "id":  "cosmetica_bzycm",
+                      "source_id":  "bZYcM",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_bzycm",
+                      "display_name_en":  "Magic Purple Spheres"
+                  },
+                  {
+                      "id":  "cosmetica_wuk1i",
+                      "source_id":  "WUK1i",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wuk1i",
+                      "display_name_en":  "Black Scarf (scarf cape)"
+                  },
+                  {
+                      "id":  "cosmetica_wonb5",
+                      "source_id":  "Wonb5",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wonb5",
+                      "display_name_en":  "Angel Wings"
+                  },
+                  {
+                      "id":  "cosmetica_4txyz",
+                      "source_id":  "4txyZ",
+                      "category":  "left_leg",
+                      "path":  "cosmetica_api/left_leg/cosmetica_4txyz",
+                      "display_name_en":  "Laucheradt\u0027s Chain"
+                  },
+                  {
+                      "id":  "cosmetica_ljuj3",
+                      "source_id":  "LJUJ3",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ljuj3",
+                      "display_name_en":  "Dragon Claws"
+                  },
+                  {
+                      "id":  "cosmetica_jqa4q",
+                      "source_id":  "jqA4q",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_jqa4q",
+                      "display_name_en":  "AK47"
+                  },
+                  {
+                      "id":  "cosmetica_ha0xj",
+                      "source_id":  "HA0Xj",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ha0xj",
+                      "display_name_en":  "Jellie Cat PieFlavours Alt"
+                  },
+                  {
+                      "id":  "cosmetica_lz3ry",
+                      "source_id":  "LZ3ry",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_lz3ry",
+                      "display_name_en":  "Shade of the Stars"
+                  },
+                  {
+                      "id":  "cosmetica_p7f0n",
+                      "source_id":  "P7F0N",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_p7f0n",
+                      "display_name_en":  "Starry Christmas Lights 4px"
+                  },
+                  {
+                      "id":  "cosmetica_ynimg",
+                      "source_id":  "YnIMg",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ynimg",
+                      "display_name_en":  "Anthaeres_\u0027s Tattered Wings V1"
+                  },
+                  {
+                      "id":  "cosmetica_hjeih",
+                      "source_id":  "HjEiH",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_hjeih",
+                      "display_name_en":  "White Cat"
+                  },
+                  {
+                      "id":  "cosmetica_aca1a",
+                      "source_id":  "aca1A",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_aca1a",
+                      "display_name_en":  "V1 Wings (ULTRAKILL)"
+                  },
+                  {
+                      "id":  "cosmetica_vbxnh",
+                      "source_id":  "vbXNH",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_vbxnh",
+                      "display_name_en":  "Cyber Katana"
+                  },
+                  {
+                      "id":  "cosmetica_xsutx",
+                      "source_id":  "xSUTx",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_xsutx",
+                      "display_name_en":  "Bloody Scythe"
+                  },
+                  {
+                      "id":  "cosmetica_y49be",
+                      "source_id":  "y49Be",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_y49be",
+                      "display_name_en":  "Arime\u0027s Wings (Northreign)"
+                  },
+                  {
+                      "id":  "cosmetica_nomjl",
+                      "source_id":  "NOmJl",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_nomjl",
+                      "display_name_en":  "Brown Fox Techno Witch Hat"
+                  },
+                  {
+                      "id":  "cosmetica_qfl8m",
+                      "source_id":  "qfL8m",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qfl8m",
+                      "display_name_en":  "Blahaj"
+                  },
+                  {
+                      "id":  "cosmetica_biz8u",
+                      "source_id":  "BiZ8u",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_biz8u",
+                      "display_name_en":  "Dark Gauntlet++"
+                  },
+                  {
+                      "id":  "cosmetica_qz2rw",
+                      "source_id":  "QZ2RW",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qz2rw",
+                      "display_name_en":  "Xe\u0027s Dragon Wings (Volcan)"
+                  },
+                  {
+                      "id":  "cosmetica_pa7bz",
+                      "source_id":  "PA7bZ",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_pa7bz",
+                      "display_name_en":  "Bunny Tail"
+                  },
+                  {
+                      "id":  "cosmetica_0xzli",
+                      "source_id":  "0Xzli",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_0xzli",
+                      "display_name_en":  "enchant aura(animated)"
+                  },
+                  {
+                      "id":  "cosmetica_gidvv",
+                      "source_id":  "GIdvV",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_gidvv",
+                      "display_name_en":  "Black Demon Tail"
+                  },
+                  {
+                      "id":  "cosmetica_pkyz2",
+                      "source_id":  "pKYZ2",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_pkyz2",
+                      "display_name_en":  "First Rat Test"
+                  },
+                  {
+                      "id":  "cosmetica_zgdtv",
+                      "source_id":  "ZgdtV",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_zgdtv",
+                      "display_name_en":  "deer tail"
+                  },
+                  {
+                      "id":  "cosmetica_a2e9y",
+                      "source_id":  "A2E9Y",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_a2e9y",
+                      "display_name_en":  "AP Royal Oak"
+                  },
+                  {
+                      "id":  "cosmetica_wlvoo",
+                      "source_id":  "WLvOO",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wlvoo",
+                      "display_name_en":  "Commandblock"
+                  },
+                  {
+                      "id":  "cosmetica_6wrey",
+                      "source_id":  "6WrEy",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_6wrey",
+                      "display_name_en":  "Eyezah\u0027s wings"
+                  },
+                  {
+                      "id":  "cosmetica_akyxo",
+                      "source_id":  "akYxo",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_akyxo",
+                      "display_name_en":  "Red and Blue Dragon Wings V2"
+                  },
+                  {
+                      "id":  "cosmetica_0srnh",
+                      "source_id":  "0SRNh",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_0srnh",
+                      "display_name_en":  "black wings (cape fix)"
+                  },
+                  {
+                      "id":  "cosmetica_4usvj",
+                      "source_id":  "4uSvj",
+                      "category":  "right_leg",
+                      "path":  "cosmetica_api/right_leg/cosmetica_4usvj",
+                      "display_name_en":  "Broken Shackle (Leg)"
+                  },
+                  {
+                      "id":  "cosmetica_vdkyj",
+                      "source_id":  "VdKyJ",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_vdkyj",
+                      "display_name_en":  "Orange \u0026 Black Cat Ears"
+                  },
+                  {
+                      "id":  "cosmetica_isv3i",
+                      "source_id":  "Isv3I",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_isv3i",
+                      "display_name_en":  "Anime Veins"
+                  },
+                  {
+                      "id":  "cosmetica_bg1gp",
+                      "source_id":  "BG1gp",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_bg1gp",
+                      "display_name_en":  "Cat Paw"
+                  },
+                  {
+                      "id":  "cosmetica_ft8ck",
+                      "source_id":  "Ft8Ck",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ft8ck",
+                      "display_name_en":  "Romeo\u0027s Gauntlet (Story Mode)"
+                  },
+                  {
+                      "id":  "cosmetica_qyh0n",
+                      "source_id":  "QYh0n",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_qyh0n",
+                      "display_name_en":  "White Claws"
+                  },
+                  {
+                      "id":  "cosmetica_185uc",
+                      "source_id":  "185UC",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_185uc",
+                      "display_name_en":  "Demon Tail (Heart Tip)"
+                  },
+                  {
+                      "id":  "cosmetica_cp4xi",
+                      "source_id":  "cP4xi",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_cp4xi",
+                      "display_name_en":  "Axolotl(blue)"
+                  },
+                  {
+                      "id":  "cosmetica_0t2r3",
+                      "source_id":  "0t2r3",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_0t2r3",
+                      "display_name_en":  "Smol Pumpkin Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_d7g5b",
+                      "source_id":  "D7g5B",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_d7g5b",
+                      "display_name_en":  "TheoBald shoulder buddy"
+                  },
+                  {
+                      "id":  "cosmetica_trhhx",
+                      "source_id":  "TRhhx",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_trhhx",
+                      "display_name_en":  "Arm Vines"
+                  },
+                  {
+                      "id":  "cosmetica_mknhp",
+                      "source_id":  "MknhP",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_mknhp",
+                      "display_name_en":  "Blue Sythe"
+                  },
+                  {
+                      "id":  "cosmetica_xvwrd",
+                      "source_id":  "Xvwrd",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_xvwrd",
+                      "display_name_en":  "pet baby dragon"
+                  },
+                  {
+                      "id":  "cosmetica_ngrnu",
+                      "source_id":  "ngRNu",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ngrnu",
+                      "display_name_en":  "Blue Robotic Wings"
+                  },
+                  {
+                      "id":  "cosmetica_ji1wc",
+                      "source_id":  "Ji1wC",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ji1wc",
+                      "display_name_en":  "Yohji Yamamotos dog"
+                  },
+                  {
+                      "id":  "cosmetica_fcvnq",
+                      "source_id":  "fcvNQ",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fcvnq",
+                      "display_name_en":  "Chapter IV SB"
+                  },
+                  {
+                      "id":  "cosmetica_fvzhj",
+                      "source_id":  "Fvzhj",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_fvzhj",
+                      "display_name_en":  "Black Hair Bow [perilstar]"
+                  },
+                  {
+                      "id":  "cosmetica_n4veg",
+                      "source_id":  "N4Veg",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_n4veg",
+                      "display_name_en":  "cat tail"
+                  },
+                  {
+                      "id":  "cosmetica_rmcs6",
+                      "source_id":  "rmcS6",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_rmcs6",
+                      "display_name_en":  "Ainz Ooal Gown Rings"
+                  },
+                  {
+                      "id":  "cosmetica_toi8n",
+                      "source_id":  "tOI8N",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_toi8n",
+                      "display_name_en":  "Pufferfish Large Arm"
+                  },
+                  {
+                      "id":  "cosmetica_r9feo",
+                      "source_id":  "r9feo",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_r9feo",
+                      "display_name_en":  "Dogtags collector"
+                  },
+                  {
+                      "id":  "cosmetica_8e82q",
+                      "source_id":  "8e82q",
+                      "category":  "left_leg",
+                      "path":  "cosmetica_api/left_leg/cosmetica_8e82q",
+                      "display_name_en":  "Bunny Slipper"
+                  },
+                  {
+                      "id":  "cosmetica_vcarr",
+                      "source_id":  "vcARR",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_vcarr",
+                      "display_name_en":  "Blue Dragon"
+                  },
+                  {
+                      "id":  "cosmetica_fq0kh",
+                      "source_id":  "Fq0kh",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_fq0kh",
+                      "display_name_en":  "King\u0027s Shoulder Pad (Black)"
+                  },
+                  {
+                      "id":  "cosmetica_k6k9i",
+                      "source_id":  "k6k9I",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_k6k9i",
+                      "display_name_en":  "Axolotl(Amythyst)"
+                  },
+                  {
+                      "id":  "cosmetica_22qan",
+                      "source_id":  "22qaN",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_22qan",
+                      "display_name_en":  "Albino Snake Pet"
+                  },
+                  {
+                      "id":  "cosmetica_t4ygv",
+                      "source_id":  "T4YGV",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_t4ygv",
+                      "display_name_en":  "Animated Flaming Hand ( Slim/Purple)"
+                  },
+                  {
+                      "id":  "cosmetica_ywzaj",
+                      "source_id":  "YwZAj",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ywzaj",
+                      "display_name_en":  "corrupt katana [ Pink ]"
+                  },
+                  {
+                      "id":  "cosmetica_nhmgy",
+                      "source_id":  "nhMGy",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_nhmgy",
+                      "display_name_en":  "Lusor\u0027s katana(held)"
+                  },
+                  {
+                      "id":  "cosmetica_ljenx",
+                      "source_id":  "LjenX",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ljenx",
+                      "display_name_en":  "Yellow Slime"
+                  },
+                  {
+                      "id":  "cosmetica_1zr0g",
+                      "source_id":  "1zR0G",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_1zr0g",
+                      "display_name_en":  "my cat"
+                  },
+                  {
+                      "id":  "cosmetica_axclt",
+                      "source_id":  "AxclT",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_axclt",
+                      "display_name_en":  "Xtsv\u0027s Pauldron Red v2"
+                  },
+                  {
+                      "id":  "cosmetica_7pby1",
+                      "source_id":  "7pby1",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_7pby1",
+                      "display_name_en":  "CK - Sword"
+                  },
+                  {
+                      "id":  "cosmetica_lfj35",
+                      "source_id":  "lfJ35",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_lfj35",
+                      "display_name_en":  "Binary Aura"
+                  },
+                  {
+                      "id":  "cosmetica_ajmay",
+                      "source_id":  "AjMaY",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_ajmay",
+                      "display_name_en":  "King\u0027s Shoulder Pad (Red)"
+                  },
+                  {
+                      "id":  "cosmetica_dzafn",
+                      "source_id":  "dZafn",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_dzafn",
+                      "display_name_en":  "CursedHook\u0027s Spooky buddies"
+                  },
+                  {
+                      "id":  "cosmetica_jxhcm",
+                      "source_id":  "JXhcM",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_jxhcm",
+                      "display_name_en":  "Black Guitar"
+                  },
+                  {
+                      "id":  "cosmetica_mtma3",
+                      "source_id":  "mTmA3",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_mtma3",
+                      "display_name_en":  "Fire Arm 200 Subs"
+                  },
+                  {
+                      "id":  "cosmetica_kmsuc",
+                      "source_id":  "KmsUC",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_kmsuc",
+                      "display_name_en":  "Dagger holster 3px"
+                  },
+                  {
+                      "id":  "cosmetica_npxgq",
+                      "source_id":  "nPXGQ",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_npxgq",
+                      "display_name_en":  "III Wings"
+                  },
+                  {
+                      "id":  "cosmetica_lvj2o",
+                      "source_id":  "LVj2O",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_lvj2o",
+                      "display_name_en":  "Megumin Hat"
+                  },
+                  {
+                      "id":  "cosmetica_v0njd",
+                      "source_id":  "v0NJd",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_v0njd",
+                      "display_name_en":  "Purple Snake Pet"
+                  },
+                  {
+                      "id":  "cosmetica_vpg2l",
+                      "source_id":  "vPg2L",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_vpg2l",
+                      "display_name_en":  "comically large packaxe"
+                  },
+                  {
+                      "id":  "cosmetica_n4edw",
+                      "source_id":  "N4EDW",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_n4edw",
+                      "display_name_en":  "crown in green circlet"
+                  },
+                  {
+                      "id":  "cosmetica_mbycr",
+                      "source_id":  "MBYcr",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_mbycr",
+                      "display_name_en":  "Terraria FoodBarbarian\u0027s Wings"
+                  },
+                  {
+                      "id":  "cosmetica_jhteu",
+                      "source_id":  "JHTEu",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_jhteu",
+                      "display_name_en":  "Splim\u0027s Golden Leaf"
+                  },
+                  {
+                      "id":  "cosmetica_uqggo",
+                      "source_id":  "UQggo",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_uqggo",
+                      "display_name_en":  "max buddy v2"
+                  },
+                  {
+                      "id":  "cosmetica_kmvsk",
+                      "source_id":  "kMvSk",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_kmvsk",
+                      "display_name_en":  "Xe\u0027s Dragon Wings (fire)"
+                  },
+                  {
+                      "id":  "cosmetica_afzsa",
+                      "source_id":  "aFzSa",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_afzsa",
+                      "display_name_en":  "Yui Resting"
+                  },
+                  {
+                      "id":  "cosmetica_r1eyu",
+                      "source_id":  "r1Eyu",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_r1eyu",
+                      "display_name_en":  "Pig Buddy"
+                  },
+                  {
+                      "id":  "cosmetica_bo5ho",
+                      "source_id":  "bo5HO",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_bo5ho",
+                      "display_name_en":  "Green Fire Hand"
+                  },
+                  {
+                      "id":  "cosmetica_fvkpp",
+                      "source_id":  "FVkpp",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fvkpp",
+                      "display_name_en":  "Finn\u0027s Backpack"
+                  },
+                  {
+                      "id":  "cosmetica_x3nzj",
+                      "source_id":  "x3NZJ",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_x3nzj",
+                      "display_name_en":  "Junior\u0027s Slim Green Hand Flame"
+                  },
+                  {
+                      "id":  "cosmetica_epjfn",
+                      "source_id":  "EpJFn",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_epjfn",
+                      "display_name_en":  "Allay Wings"
+                  },
+                  {
+                      "id":  "cosmetica_bzyzz",
+                      "source_id":  "bZyzz",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_bzyzz",
+                      "display_name_en":  "Five Fox Tails"
+                  },
+                  {
+                      "id":  "cosmetica_apqmc",
+                      "source_id":  "apQMC",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_apqmc",
+                      "display_name_en":  "wizard"
+                  },
+                  {
+                      "id":  "cosmetica_wkeon",
+                      "source_id":  "WkEOn",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_wkeon",
+                      "display_name_en":  "Hermit Purple JoJo"
+                  },
+                  {
+                      "id":  "cosmetica_8yvx7",
+                      "source_id":  "8yvx7",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_8yvx7",
+                      "display_name_en":  "Bi Wrist Band (Retro_8)"
+                  },
+                  {
+                      "id":  "cosmetica_fa5xo",
+                      "source_id":  "Fa5xO",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_fa5xo",
+                      "display_name_en":  "Junior\u0027s Sans Buddy (Fixed)"
+                  },
+                  {
+                      "id":  "cosmetica_xu7ca",
+                      "source_id":  "xU7CA",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_xu7ca",
+                      "display_name_en":  "Moth Wings - Pale Purple"
+                  },
+                  {
+                      "id":  "cosmetica_vemfw",
+                      "source_id":  "VEmFw",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_vemfw",
+                      "display_name_en":  "Hamon JoJo (Fixed)"
+                  },
+                  {
+                      "id":  "cosmetica_qvrek",
+                      "source_id":  "Qvrek",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qvrek",
+                      "display_name_en":  "Death\u0027s Ascension Dark"
+                  },
+                  {
+                      "id":  "cosmetica_rikbf",
+                      "source_id":  "RIKbF",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_rikbf",
+                      "display_name_en":  "Cute little demon"
+                  },
+                  {
+                      "id":  "cosmetica_9feid",
+                      "source_id":  "9FEId",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_9feid",
+                      "display_name_en":  "Axolotl Buddy - Albino"
+                  },
+                  {
+                      "id":  "cosmetica_59paf",
+                      "source_id":  "59pAf",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_59paf",
+                      "display_name_en":  "Army stand"
+                  },
+                  {
+                      "id":  "cosmetica_rhw9b",
+                      "source_id":  "Rhw9B",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_rhw9b",
+                      "display_name_en":  "____Dragon\u0027s shoulder buddy"
+                  },
+                  {
+                      "id":  "cosmetica_2ubnx",
+                      "source_id":  "2UBnX",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_2ubnx",
+                      "display_name_en":  "Blue Katana"
+                  },
+                  {
+                      "id":  "cosmetica_ufa6p",
+                      "source_id":  "uFa6p",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_ufa6p",
+                      "display_name_en":  "Spellblade\u0027s Pointy Hat"
+                  },
+                  {
+                      "id":  "cosmetica_w6fkg",
+                      "source_id":  "w6FkG",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_w6fkg",
+                      "display_name_en":  "Dog Buddy - Wolf"
+                  },
+                  {
+                      "id":  "cosmetica_g9osc",
+                      "source_id":  "G9OSc",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/backpacks/cosmetica_g9osc",
+                      "display_name_en":  "Chonky Rat Balloon"
+                  },
+                  {
+                      "id":  "cosmetica_eiybk",
+                      "source_id":  "EIYBk",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_eiybk",
+                      "display_name_en":  "Basic Crown"
+                  },
+                  {
+                      "id":  "cosmetica_kw6eq",
+                      "source_id":  "Kw6eq",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_kw6eq",
+                      "display_name_en":  "End Crystal Staff (By Ryaw)"
+                  },
+                  {
+                      "id":  "cosmetica_wczkd",
+                      "source_id":  "wCZKd",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_wczkd",
+                      "display_name_en":  "Blue Coat"
+                  },
+                  {
+                      "id":  "cosmetica_sqqco",
+                      "source_id":  "SqQcO",
+                      "category":  "wings",
+                      "path":  "cosmetica_api/backpacks/cosmetica_sqqco",
+                      "display_name_en":  "Columbina Wings"
+                  },
+                  {
+                      "id":  "cosmetica_ndkw9",
+                      "source_id":  "NDKw9",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_ndkw9",
+                      "display_name_en":  "adviser999world fixed"
+                  },
+                  {
+                      "id":  "cosmetica_hpj59",
+                      "source_id":  "HpJ59",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_hpj59",
+                      "display_name_en":  "Optimus Gang \"OG\"beanie"
+                  },
+                  {
+                      "id":  "cosmetica_kvyjy",
+                      "source_id":  "kVyjy",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_kvyjy",
+                      "display_name_en":  "Blue And Gold Samurai Shouder"
+                  },
+                  {
+                      "id":  "cosmetica_cvypl",
+                      "source_id":  "Cvypl",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_cvypl",
+                      "display_name_en":  "asian straw hat thing"
+                  },
+                  {
+                      "id":  "cosmetica_zyiiq",
+                      "source_id":  "zyIIq",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_zyiiq",
+                      "display_name_en":  "Robotic Forearm"
+                  },
+                  {
+                      "id":  "cosmetica_j65yg",
+                      "source_id":  "j65Yg",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_j65yg",
+                      "display_name_en":  "mimic book (Mhyrolia)"
+                  },
+                  {
+                      "id":  "cosmetica_ptmyl",
+                      "source_id":  "PTMYl",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_ptmyl",
+                      "display_name_en":  "BastiGHG"
+                  },
+                  {
+                      "id":  "cosmetica_ouxsh",
+                      "source_id":  "OuXsh",
+                      "category":  "right_arm",
+                      "path":  "cosmetica_api/right_arm/cosmetica_ouxsh",
+                      "display_name_en":  "Fire Arm Chapter III"
+                  },
+                  {
+                      "id":  "cosmetica_9pmai",
+                      "source_id":  "9pmAI",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/left_arm/cosmetica_9pmai",
+                      "display_name_en":  "Cow"
+                  },
+                  {
+                      "id":  "cosmetica_arigw",
+                      "source_id":  "arIGw",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_arigw",
+                      "display_name_en":  "Raven Staff Equipped"
+                  },
+                  {
+                      "id":  "cosmetica_lmqtb",
+                      "source_id":  "lMqTb",
+                      "category":  "pets",
+                      "path":  "cosmetica_api/right_arm/cosmetica_lmqtb",
+                      "display_name_en":  "custom crimson dragon pet"
+                  },
+                  {
+                      "id":  "cosmetica_kbkt1",
+                      "source_id":  "kBKt1",
+                      "category":  "right_arm",
+                      "path":  "cosmetica_api/right_arm/cosmetica_kbkt1",
+                      "display_name_en":  "Right Fire Arm"
+                  },
+                  {
+                      "id":  "cosmetica_t7jaa",
+                      "source_id":  "t7JAA",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_t7jaa",
+                      "display_name_en":  "Crusader Black Tunic"
+                  },
+                  {
+                      "id":  "cosmetica_qp3fd",
+                      "source_id":  "Qp3fD",
+                      "category":  "backpacks",
+                      "path":  "cosmetica_api/backpacks/cosmetica_qp3fd",
+                      "display_name_en":  "Curious Robin"
+                  },
+                  {
+                      "id":  "cosmetica_yscff",
+                      "source_id":  "yscff",
+                      "category":  "left_arm",
+                      "path":  "cosmetica_api/left_arm/cosmetica_yscff",
+                      "display_name_en":  "Mini Human!Lunar"
+                  },
+                  {
+                      "id":  "cosmetica_37kvb",
+                      "source_id":  "37KVb",
+                      "category":  "hats",
+                      "path":  "cosmetica_api/hats/cosmetica_37kvb",
+                      "display_name_en":  "Black Frog Bucket Hat"
+                  }
+              ]
+}

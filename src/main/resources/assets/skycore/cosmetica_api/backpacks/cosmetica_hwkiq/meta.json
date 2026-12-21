@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "hwkIq",
+  "display_name": "Enchantment Aura (Purple)",
+  "category": "backpacks",
+  "attachment": "body",
+  "scale": 1.0,
+  "x": 0.0,
+  "y": -0.84375,
+  "z": 0.0,
+  "mirrored": false,
+  "frames": 16,
+  "ticks_per_frame": 3,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

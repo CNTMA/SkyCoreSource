@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "Pq54K",
+  "display_name": "ROYAL HALo",
+  "category": "hats",
+  "attachment": "head",
+  "scale": 1.0,
+  "x": 0.0,
+  "y": 0.84375,
+  "z": 0.0625,
+  "mirrored": false,
+  "frames": 19,
+  "ticks_per_frame": 1,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

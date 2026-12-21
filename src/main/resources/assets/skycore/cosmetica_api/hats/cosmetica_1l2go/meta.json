@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "1l2GO",
+  "display_name": "Star Earrings",
+  "category": "hats",
+  "attachment": "head",
+  "scale": 1.0,
+  "x": -0.03125,
+  "y": 0.125,
+  "z": -0.0625,
+  "mirrored": false,
+  "frames": 1,
+  "ticks_per_frame": 5,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

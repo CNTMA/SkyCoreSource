@@ -1,0 +1,6 @@
+Sound Visualizer 1.0.2 by DGNeoS
+Upstream: https://modrinth.com/mod/sound-visualizer
+Original JAR metadata declares MIT.
+The seven directional indicator PNGs are retained from the original JAR.
+The Java adapter and custom Skycore rendering are independently implemented.
+No original classes, mixins, shader overrides or mod entrypoints are bundled.

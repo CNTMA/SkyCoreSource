@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "gWj5h",
+  "display_name": "Dragon Buddy",
+  "category": "hats",
+  "attachment": "head",
+  "scale": 0.82,
+  "x": 0.0,
+  "y": 0.08,
+  "z": 0.0,
+  "mirrored": false,
+  "frames": 1,
+  "ticks_per_frame": 5,
+  "preview_scale": 1.35,
+  "preview_yaw": 148.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

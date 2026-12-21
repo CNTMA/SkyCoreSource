@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "N4Veg",
+  "display_name": "cat tail",
+  "category": "backpacks",
+  "attachment": "body",
+  "scale": 1.0,
+  "x": 0.0,
+  "y": -0.125,
+  "z": -0.03125,
+  "mirrored": false,
+  "frames": 1,
+  "ticks_per_frame": 1,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

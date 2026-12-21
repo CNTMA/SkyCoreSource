@@ -1,0 +1,345 @@
+[
+  {
+    "id": "bayonet",
+    "model": "bayonet",
+    "knife": "Bayonet Knife",
+    "skin": "Default",
+    "label": "Bayonet Knife"
+  },
+  {
+    "id": "bowie",
+    "model": "bowie",
+    "knife": "Bowie Knife",
+    "skin": "Default",
+    "label": "Bowie Knife"
+  },
+  {
+    "id": "butterfly",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Default",
+    "label": "Butterfly Knife"
+  },
+  {
+    "id": "butterfly_crimsonweb",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Crimson Web",
+    "label": "Butterfly Knife | Crimson Web"
+  },
+  {
+    "id": "butterfly_doppler_p4",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Doppler Phase 4",
+    "label": "Butterfly Knife | Doppler Phase 4"
+  },
+  {
+    "id": "butterfly_gammadoppler",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Gamma Doppler",
+    "label": "Butterfly Knife | Gamma Doppler"
+  },
+  {
+    "id": "butterfly_lore",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Lore",
+    "label": "Butterfly Knife | Lore"
+  },
+  {
+    "id": "butterfly_slaughter",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Slaughter",
+    "label": "Butterfly Knife | Slaughter"
+  },
+  {
+    "id": "butterfly_tigertooth",
+    "model": "butterfly",
+    "knife": "Butterfly Knife",
+    "skin": "Tiger Tooth",
+    "label": "Butterfly Knife | Tiger Tooth"
+  },
+  {
+    "id": "canis",
+    "model": "canis",
+    "knife": "Survival Knife",
+    "skin": "Default",
+    "label": "Survival Knife"
+  },
+  {
+    "id": "cord",
+    "model": "cord",
+    "knife": "Paracord Knife",
+    "skin": "Default",
+    "label": "Paracord Knife"
+  },
+  {
+    "id": "css",
+    "model": "css",
+    "knife": "Classic Knife",
+    "skin": "Default",
+    "label": "Classic Knife"
+  },
+  {
+    "id": "default_ct",
+    "model": "default_ct",
+    "knife": "CT Knife",
+    "skin": "Default",
+    "label": "CT Knife"
+  },
+  {
+    "id": "default_t",
+    "model": "default_t",
+    "knife": "T Knife",
+    "skin": "Default",
+    "label": "T Knife"
+  },
+  {
+    "id": "falchion",
+    "model": "falchion",
+    "knife": "Falchion Knife",
+    "skin": "Default",
+    "label": "Falchion Knife"
+  },
+  {
+    "id": "flip",
+    "model": "flip",
+    "knife": "Flip Knife",
+    "skin": "Default",
+    "label": "Flip Knife"
+  },
+  {
+    "id": "gut",
+    "model": "gut",
+    "knife": "Gut Knife",
+    "skin": "Default",
+    "label": "Gut Knife"
+  },
+  {
+    "id": "karambit",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Default",
+    "label": "Karambit Knife"
+  },
+  {
+    "id": "karambit_crimsonweb",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Crimson Web",
+    "label": "Karambit Knife | Crimson Web"
+  },
+  {
+    "id": "karambit_doppler_p4",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Doppler Phase 4",
+    "label": "Karambit Knife | Doppler Phase 4"
+  },
+  {
+    "id": "karambit_gammadoppler",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Gamma Doppler",
+    "label": "Karambit Knife | Gamma Doppler"
+  },
+  {
+    "id": "karambit_lore",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Lore",
+    "label": "Karambit Knife | Lore"
+  },
+  {
+    "id": "karambit_slaughter",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Slaughter",
+    "label": "Karambit Knife | Slaughter"
+  },
+  {
+    "id": "karambit_tigertooth",
+    "model": "karambit",
+    "knife": "Karambit Knife",
+    "skin": "Tiger Tooth",
+    "label": "Karambit Knife | Tiger Tooth"
+  },
+  {
+    "id": "kukri",
+    "model": "kukri",
+    "knife": "Kukri Knife",
+    "skin": "Default",
+    "label": "Kukri Knife"
+  },
+  {
+    "id": "m9",
+    "model": "m9",
+    "knife": "M9 Bayonet Knife",
+    "skin": "Default",
+    "label": "M9 Bayonet Knife"
+  },
+  {
+    "id": "m9_crimsonweb",
+    "model": "m9",
+    "knife": "M9 Bayonet Knife",
+    "skin": "Crimson Web",
+    "label": "M9 Bayonet Knife | Crimson Web"
+  },
+  {
+    "id": "m9_doppler_p4",
+    "model": "m9",
+    "knife": "M9 Bayonet Knife",
+    "skin": "Doppler Phase 4",
+    "label": "M9 Bayonet Knife | Doppler Phase 4"
+  },
+  {
+    "id": "m9_gammadoppler",
+    "model": "m9",
+    "knife": "M9 Bayonet Knife",
+    "skin": "Gamma Doppler",
+    "label": "M9 Bayonet Knife | Gamma Doppler"
+  },
+  {
+    "id": "m9_slaughter",
+    "model": "m9",
+    "knife": "M9 Bayonet Knife",
+    "skin": "Slaughter",
+    "label": "M9 Bayonet Knife | Slaughter"
+  },
+  {
+    "id": "m9_tigertooth",
+    "model": "m9",
+    "knife": "M9 Bayonet Knife",
+    "skin": "Tiger Tooth",
+    "label": "M9 Bayonet Knife | Tiger Tooth"
+  },
+  {
+    "id": "navaja",
+    "model": "navaja",
+    "knife": "Navaja Knife",
+    "skin": "Default",
+    "label": "Navaja Knife"
+  },
+  {
+    "id": "outdoor",
+    "model": "outdoor",
+    "knife": "Nomad Knife",
+    "skin": "Default",
+    "label": "Nomad Knife"
+  },
+  {
+    "id": "push",
+    "model": "push",
+    "knife": "Shadow Daggers",
+    "skin": "Default",
+    "label": "Shadow Daggers"
+  },
+  {
+    "id": "skeleton",
+    "model": "skeleton",
+    "knife": "Skeleton Knife",
+    "skin": "Default",
+    "label": "Skeleton Knife"
+  },
+  {
+    "id": "skeleton_slaughter",
+    "model": "skeleton",
+    "knife": "Skeleton Knife",
+    "skin": "Slaughter",
+    "label": "Skeleton Knife | Slaughter"
+  },
+  {
+    "id": "stiletto",
+    "model": "stiletto",
+    "knife": "Stiletto Knife",
+    "skin": "Default",
+    "label": "Stiletto Knife"
+  },
+  {
+    "id": "stiletto_crimsonweb",
+    "model": "stiletto",
+    "knife": "Stiletto Knife",
+    "skin": "Crimson Web",
+    "label": "Stiletto Knife | Crimson Web"
+  },
+  {
+    "id": "stiletto_doppler_p4",
+    "model": "stiletto",
+    "knife": "Stiletto Knife",
+    "skin": "Doppler Phase 4",
+    "label": "Stiletto Knife | Doppler Phase 4"
+  },
+  {
+    "id": "stiletto_slaughter",
+    "model": "stiletto",
+    "knife": "Stiletto Knife",
+    "skin": "Slaughter",
+    "label": "Stiletto Knife | Slaughter"
+  },
+  {
+    "id": "stiletto_tigertooth",
+    "model": "stiletto",
+    "knife": "Stiletto Knife",
+    "skin": "Tiger Tooth",
+    "label": "Stiletto Knife | Tiger Tooth"
+  },
+  {
+    "id": "tactical",
+    "model": "tactical",
+    "knife": "Huntsman Knife",
+    "skin": "Default",
+    "label": "Huntsman Knife"
+  },
+  {
+    "id": "talon",
+    "model": "talon",
+    "knife": "Talon Knife",
+    "skin": "Default",
+    "label": "Talon Knife"
+  },
+  {
+    "id": "ursus",
+    "model": "ursus",
+    "knife": "Ursus Knife",
+    "skin": "Default",
+    "label": "Ursus Knife"
+  },
+  {
+    "id": "ursus_crimsonweb",
+    "model": "ursus",
+    "knife": "Ursus Knife",
+    "skin": "Crimson Web",
+    "label": "Ursus Knife | Crimson Web"
+  },
+  {
+    "id": "ursus_doppler_p4",
+    "model": "ursus",
+    "knife": "Ursus Knife",
+    "skin": "Doppler Phase 4",
+    "label": "Ursus Knife | Doppler Phase 4"
+  },
+  {
+    "id": "ursus_gammadoppler",
+    "model": "ursus",
+    "knife": "Ursus Knife",
+    "skin": "Gamma Doppler",
+    "label": "Ursus Knife | Gamma Doppler"
+  },
+  {
+    "id": "ursus_slaughter",
+    "model": "ursus",
+    "knife": "Ursus Knife",
+    "skin": "Slaughter",
+    "label": "Ursus Knife | Slaughter"
+  },
+  {
+    "id": "ursus_tigertooth",
+    "model": "ursus",
+    "knife": "Ursus Knife",
+    "skin": "Tiger Tooth",
+    "label": "Ursus Knife | Tiger Tooth"
+  }
+]

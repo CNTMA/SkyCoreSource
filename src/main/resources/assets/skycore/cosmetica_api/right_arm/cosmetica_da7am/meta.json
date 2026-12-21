@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "dA7AM",
+  "display_name": "Miku shoulder buddy",
+  "category": "right_arm",
+  "attachment": "right_arm",
+  "scale": 1.0,
+  "x": 0.09375,
+  "y": 0.3125,
+  "z": 0.0,
+  "mirrored": false,
+  "frames": 1,
+  "ticks_per_frame": 5,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

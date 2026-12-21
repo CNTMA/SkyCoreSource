@@ -1,0 +1,52 @@
+{
+    "sources":  [
+                    {
+                        "type":  "minecraft:single",
+                        "resource":  "skycore:block/winter_garland"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/oak_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/spruce_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/birch_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/jungle_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/acacia_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/dark_oak_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/mangrove_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/cherry_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/azalea_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/flowering_azalea_leaves",
+                        "type":  "minecraft:single"
+                    },
+                    {
+                        "resource":  "skycore:block/vanilla_winter/pale_oak_leaves",
+                        "type":  "minecraft:single"
+                    }
+                ]
+}

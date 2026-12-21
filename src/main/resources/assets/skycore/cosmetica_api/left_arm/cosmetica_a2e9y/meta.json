@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "A2E9Y",
+  "display_name": "AP Royal Oak",
+  "category": "left_arm",
+  "attachment": "left_arm",
+  "scale": 1.0,
+  "x": -0.0625,
+  "y": 0.375,
+  "z": 0.0,
+  "mirrored": false,
+  "frames": 1,
+  "ticks_per_frame": 5,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}

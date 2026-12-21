@@ -1,0 +1,19 @@
+{
+  "format": "cosmetica_block",
+  "source": "Cosmetica",
+  "source_id": "ehfW9",
+  "display_name": "Chapter III Bandana",
+  "category": "hats",
+  "attachment": "head",
+  "scale": 1.0,
+  "x": 0.0,
+  "y": 0.75,
+  "z": 0.0,
+  "mirrored": false,
+  "frames": 1,
+  "ticks_per_frame": 5,
+  "preview_scale": 1.0,
+  "preview_yaw": -32.0,
+  "preview_pitch": 18.0,
+  "preview_y": 0.0
+}
